@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vamo de Pagodin - Ingressos</title>
+
+<style>
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#0f3b2e;
+color:white;
+text-align:center;
+}
+
+header{
+padding:40px 20px;
+background:#0b2c22;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:#14543f;
+border-radius:12px;
+padding:30px;
+margin-top:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.price{
+font-size:22px;
+margin:10px 0;
+}
+
+button{
+background:#00c46a;
+border:none;
+padding:15px 25px;
+font-size:18px;
+color:white;
+border-radius:8px;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+background:#00a95b;
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+font-size:14px;
+opacity:0.8;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🎶 VAMO DE PAGODIN</h1>
+<p>Bot Cocktail & Bar</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Ingressos</h2>
+
+<div class="price">👨 Masculino — R$30</div>
+<div class="price">👩 Feminino — R$30</div>
+<div class="price">👫 Casal — R$50</div>
+
+<p><b>Entrada Limitada</b></p>
+
+<button onclick="comprar()">Comprar pelo WhatsApp</button>
+
+</div>
+
+</div>
+
+<footer>
+Organização: Diário Caxiense & Bot Cocktail and Bar
+</footer>
+
+<script>
+
+function comprar(){
+
+const numero = "5599999999999"   // TROQUE PELO SEU WHATSAPP
+const msg = "Olá! Quero comprar ingresso do Vamo de Pagodin"
+
+window.location.href = "https://wa.me/" + numero + "?text=" + encodeURIComponent(msg)
+
+}
+
+</script>
+
+</body>
+</html>
